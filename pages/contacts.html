@@ -1,0 +1,613 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071426">
+
+    <title>Contact Us | HostelBasai</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/contacts.css">
+</head>
+
+<body class="contact-page">
+
+<!-- NAVBAR -->
+
+<header class="header">
+    <nav class="navbar container">
+
+        <a href="../index.html" class="logo"><img src="../assets/images/hostelbasai-logo.png" alt="HostelBasai" style="display:block;width:160px;max-width:100%;height:auto;"></a>
+
+        <button class="contact-menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <div class="contact-nav-links" id="navLinks">
+
+            <a href="../index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="contacts.html" class="nav-active">Contact</a>
+            <a href="login.html">Login</a>
+
+            <a href="register.html" class="contact-nav-btn">
+                Get Started →
+            </a>
+
+        </div>
+
+    </nav>
+</header>
+
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="contact-hero">
+
+    <div class="contact-glow"></div>
+
+    <div class="contact-container">
+
+        <div class="contact-badge">
+            <span></span>
+            WE ARE HERE TO HELP
+        </div>
+
+        <h1>
+            Let's Start a
+            <span>Conversation.</span>
+        </h1>
+
+        <p>
+            Have a question about HostelBasai?
+            Need technical assistance or want to know more
+            about our platform? Send us a message.
+        </p>
+
+        <a href="#contact-form" class="contact-hero-btn">
+            Send Us a Message →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT INFORMATION -->
+
+<section class="contact-information">
+
+    <div class="contact-container">
+
+        <div class="contact-section-heading">
+
+            <span class="contact-eyebrow">GET IN TOUCH</span>
+
+            <h2>
+                How Can We
+                <span>Help You?</span>
+            </h2>
+
+            <p>
+                Choose the type of assistance you need.
+                Our contact form is ready for your inquiry.
+            </p>
+
+        </div>
+
+
+        <div class="contact-info-grid">
+
+            <article class="contact-info-card">
+
+                <div class="contact-info-icon">💬</div>
+
+                <h3>General Inquiries</h3>
+
+                <p>
+                    Questions about HostelBasai, its services
+                    and how the platform works.
+                </p>
+
+                <a href="#contact-form"
+                   data-subject="General Inquiry">
+                    Send an Inquiry →
+                </a>
+
+            </article>
+
+
+            <article class="contact-info-card">
+
+                <div class="contact-info-icon">🛠️</div>
+
+                <h3>Technical Support</h3>
+
+                <p>
+                    Need help with registration, login,
+                    account access or technical issues?
+                </p>
+
+                <a href="#contact-form"
+                   data-subject="Technical Support">
+                    Get Technical Help →
+                </a>
+
+            </article>
+
+
+            <article class="contact-info-card">
+
+                <div class="contact-info-icon">🏢</div>
+
+                <h3>Hostel Partnerships</h3>
+
+                <p>
+                    Interested in bringing your hostel
+                    onto the HostelBasai platform?
+                </p>
+
+                <a href="#contact-form"
+                   data-subject="Hostel Partnership">
+                    Contact About Partnership →
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT FORM SECTION -->
+
+<section class="contact-form-section" id="contact-form">
+
+    <div class="contact-container contact-form-layout">
+
+        <!-- LEFT SIDE -->
+
+        <div class="contact-form-info">
+
+            <span class="contact-eyebrow">CONTACT HostelBasai</span>
+
+            <h2>
+                Tell Us What's
+                <span>On Your Mind.</span>
+            </h2>
+
+            <p>
+                Complete the form with your details and
+                inquiry. Please provide accurate information
+                so your request can be handled appropriately.
+            </p>
+
+            <div class="contact-benefits">
+
+                <div>
+                    <span>✓</span>
+                    Simple inquiry submission
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Support for students and wardens
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    General platform inquiries
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Clear communication
+                </div>
+
+            </div>
+
+
+            <div class="contact-note">
+
+                <span>ℹ️</span>
+
+                <p>
+                    Contact messages will be enabled for
+                    delivery after the backend and support
+                    email integration are configured.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE FORM -->
+
+        <div class="contact-form-card">
+
+            <div class="contact-form-heading">
+
+                <h3>Send a Message</h3>
+
+                <p>Fill in the details below.</p>
+
+            </div>
+
+
+            <form id="contactForm">
+
+                <div class="contact-input-group">
+
+                    <label for="contactName">Full Name *</label>
+
+                    <input
+                        type="text"
+                        id="contactName"
+                        name="name"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="contact-input-group">
+
+                    <label for="contactEmail">Email Address *</label>
+
+                    <input
+                        type="email"
+                        id="contactEmail"
+                        name="email"
+                        placeholder="example@email.com"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="contact-input-group">
+
+                    <label for="contactRole">I Am A *</label>
+
+                    <select id="contactRole"
+                            name="role"
+                            required>
+
+                        <option value="">Select your role</option>
+                        <option value="Student">Student</option>
+                        <option value="Warden">Warden</option>
+                        <option value="Hostel Owner">Hostel Owner</option>
+                        <option value="Visitor">Visitor</option>
+                        <option value="Other">Other</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="contact-input-group">
+
+                    <label for="contactSubject">Subject *</label>
+
+                    <select id="contactSubject"
+                            name="subject"
+                            required>
+
+                        <option value="">Select a subject</option>
+                        <option value="General Inquiry">General Inquiry</option>
+                        <option value="Technical Support">Technical Support</option>
+                        <option value="Hostel Partnership">Hostel Partnership</option>
+                        <option value="Account Assistance">Account Assistance</option>
+                        <option value="Feedback">Feedback</option>
+                        <option value="Other">Other</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="contact-input-group">
+
+                    <label for="contactMessage">Your Message *</label>
+
+                    <textarea
+                        id="contactMessage"
+                        name="message"
+                        rows="5"
+                        maxlength="1500"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                    <small class="character-count">
+                        <span id="messageCount">0</span>/1500 characters
+                    </small>
+
+                </div>
+
+
+                <label class="contact-consent">
+
+                    <input type="checkbox"
+                           id="contactConsent"
+                           required>
+
+                    <span>
+                        I agree to provide my information
+                        for handling this inquiry.
+                    </span>
+
+                </label>
+
+
+                <button type="submit"
+                        class="contact-submit-btn">
+
+                    Submit Message →
+
+                </button>
+
+
+                <p id="contactStatus"
+                   class="contact-status"
+                   aria-live="polite">
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FAQ SECTION -->
+
+<section class="contact-faq">
+
+    <div class="contact-container">
+
+        <div class="contact-section-heading">
+
+            <span class="contact-eyebrow">HELP CENTER</span>
+
+            <h2>
+                Frequently Asked
+                <span>Questions.</span>
+            </h2>
+
+            <p>
+                Find answers to some common questions
+                about HostelBasai.
+            </p>
+
+        </div>
+
+
+        <div class="faq-list">
+
+            <article class="faq-item">
+
+                <button class="faq-question"
+                        aria-expanded="false"
+                        type="button">
+
+                    <span>What is HostelBasai?</span>
+
+                    <span class="faq-icon">+</span>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        HostelBasai is a planned multi-tenant
+                        hostel management platform designed
+                        to bring hostel operations into one
+                        centralized system.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="faq-item">
+
+                <button class="faq-question"
+                        aria-expanded="false"
+                        type="button">
+
+                    <span>Who can register on HostelBasai?</span>
+
+                    <span class="faq-icon">+</span>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Wardens can submit hostel registration
+                        requests. Students can register using
+                        an invitation code provided by their
+                        hostel warden.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="faq-item">
+
+                <button class="faq-question"
+                        aria-expanded="false"
+                        type="button">
+
+                    <span>How does hostel approval work?</span>
+
+                    <span class="faq-icon">+</span>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        A Super Admin will review submitted
+                        hostel registration requests. Hostel
+                        management access will depend on
+                        approval.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="faq-item">
+
+                <button class="faq-question"
+                        aria-expanded="false"
+                        type="button">
+
+                    <span>Can one warden manage multiple hostels?</span>
+
+                    <span class="faq-icon">+</span>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        HostelBasai is designed to support
+                        multiple hostels on one platform.
+                        Warden access and assigned hostel
+                        permissions will be determined by
+                        the final account configuration.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="faq-item">
+
+                <button class="faq-question"
+                        aria-expanded="false"
+                        type="button">
+
+                    <span>Does the contact form send messages now?</span>
+
+                    <span class="faq-icon">+</span>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Not yet. The current form performs
+                        frontend validation. Actual message
+                        delivery requires backend integration.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="contact-cta">
+
+    <div class="contact-container">
+
+        <span class="contact-eyebrow">JOIN THE PLATFORM</span>
+
+        <h2>
+            Ready to Experience
+            <span>Smarter Hostel Management?</span>
+        </h2>
+
+        <p>
+            Start your HostelBasai journey today.
+        </p>
+
+        <a href="register.html" class="contact-hero-btn">
+            Create Your Account →
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="contact-footer">
+
+    <div class="contact-container">
+
+        <div class="contact-footer-main">
+
+            <a href="../index.html" class="logo"><img src="../assets/images/hostelbasai-logo.png" alt="HostelBasai" style="display:block;width:160px;max-width:100%;height:auto;"></a>
+
+            <p>
+                Smarter Hostel Management. One Platform.
+            </p>
+
+            <div class="contact-footer-links">
+
+                <a href="../index.html">Home</a>
+                <a href="features.html">Features</a>
+                <a href="contacts.html">Contact</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+
+            </div>
+
+        </div>
+
+        <div class="contact-copyright">
+
+            © <span id="currentYear"></span>
+            HostelBasai. All rights reserved.
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script src="../js/contacts.js"></script>
+
+</body>
+</html>

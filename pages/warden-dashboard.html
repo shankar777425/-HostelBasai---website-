@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Warden Dashboard | HostelBasai</title>
+
+    <link rel="stylesheet" href="../css/warden-dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="sidebar-logo">
+                <img src="../assets/images/hostelbasai-logo.png" alt="HostelBasai" style="display:block;width:160px;max-width:100%;height:auto;"></span>
+            </div>
+
+            <div class="sidebar-heading">MAIN MENU</div>
+
+            <nav class="sidebar-nav">
+
+                <a href="#overview" class="nav-link active">
+                    <span class="nav-icon">⌂</span>
+                    <span>Overview</span>
+                </a>
+
+                <a href="#students" class="nav-link">
+                    <span class="nav-icon">♙</span>
+                    <span>Students</span>
+                </a>
+
+                <a href="#rooms" class="nav-link">
+                    <span class="nav-icon">▦</span>
+                    <span>Rooms</span>
+                </a>
+
+                <a href="#payments" class="nav-link">
+                    <span class="nav-icon">₹</span>
+                    <span>Payments</span>
+                </a>
+
+                <a href="#bookings" class="nav-link">
+                    <span class="nav-icon">▣</span>
+                    <span>Bookings</span>
+                </a>
+
+                <a href="#complaints" class="nav-link">
+                    <span class="nav-icon">✉</span>
+                    <span>Complaints</span>
+                </a>
+
+                <a href="#announcements" class="nav-link">
+                    <span class="nav-icon">◉</span>
+                    <span>Announcements</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-heading settings-heading">PREFERENCES</div>
+
+            <nav class="sidebar-nav">
+                <a href="#settings" class="nav-link">
+                    <span class="nav-icon">⚙</span>
+                    <span>Settings</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-help">
+                    <h4>Need Help?</h4>
+                    <p>Contact the HostelBasai support team.</p>
+                    <a href="contacts.html">Get Support →</a>
+                </div>
+
+                <a href="login.html" class="logout-link">
+                    <span>↪</span>
+                    Logout
+                </a>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div class="topbar-left">
+                    <button id="menuToggle" class="menu-toggle"
+                        aria-label="Toggle sidebar"
+                        aria-expanded="false">
+                        ☰
+                    </button>
+
+                    <div>
+                        <h2>Warden Dashboard</h2>
+                        <p>Manage your hostel operations.</p>
+                    </div>
+                </div>
+
+                <div class="topbar-right">
+                    <div class="profile-info">
+                        <div class="profile-avatar">W</div>
+                        <div>
+                            <h4>Warden</h4>
+                            <p>Hostel Administrator</p>
+                        </div>
+                    </div>
+                </div>
+
+            </header>
+
+            <!-- DASHBOARD OVERVIEW -->
+            <section class="dashboard-section" id="overview">
+
+                <div class="welcome-section">
+                    <div>
+                        <span class="welcome-label">WARDEN PANEL</span>
+                        <h1>Welcome to HostelBasai</h1>
+                        <p>
+                            Your central place to manage hostel activities
+                            and student services.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- MANAGEMENT CARDS -->
+                <div class="section-title">
+                    <div>
+                        <h2>Hostel Management</h2>
+                        <p>Choose an area to manage.</p>
+                    </div>
+                </div>
+
+                <div class="management-grid">
+
+                    <a href="#students" class="management-card">
+                        <div class="card-icon blue-icon">♙</div>
+                        <h3>Student Management</h3>
+                        <p>Manage student profiles and hostel membership.</p>
+                        <span class="card-action">Open Section →</span>
+                    </a>
+
+                    <a href="#rooms" class="management-card">
+                        <div class="card-icon purple-icon">▦</div>
+                        <h3>Room Management</h3>
+                        <p>Organize rooms and room allocation.</p>
+                        <span class="card-action">Open Section →</span>
+                    </a>
+
+                    <a href="#payments" class="management-card">
+                        <div class="card-icon green-icon">₹</div>
+                        <h3>Payments</h3>
+                        <p>Manage hostel payment records.</p>
+                        <span class="card-action">Open Section →</span>
+                    </a>
+
+                    <a href="#bookings" class="management-card">
+                        <div class="card-icon orange-icon">▣</div>
+                        <h3>Bookings</h3>
+                        <p>Review and manage room booking requests.</p>
+                        <span class="card-action">Open Section →</span>
+                    </a>
+
+                    <a href="#complaints" class="management-card">
+                        <div class="card-icon red-icon">✉</div>
+                        <h3>Complaints</h3>
+                        <p>Review student complaints and requests.</p>
+                        <span class="card-action">Open Section →</span>
+                    </a>
+
+                    <a href="#announcements" class="management-card">
+                        <div class="card-icon cyan-icon">◉</div>
+                        <h3>Announcements</h3>
+                        <p>Share important hostel notices.</p>
+                        <span class="card-action">Open Section →</span>
+                    </a>
+
+                </div>
+
+            </section>
+
+            <!-- EMPTY MANAGEMENT SECTIONS -->
+            <section class="dashboard-section content-section" id="students">
+                <div class="section-title">
+                    <div>
+                        <h2>Student Management</h2>
+                        <p>Manage students who belong to your hostel.</p>
+                    </div>
+                </div>
+                <div class="empty-state">
+                    <div class="empty-icon">♙</div>
+                    <h3>No student records yet</h3>
+                    <p>Student records will appear here when they are added.</p>
+                </div>
+            </section>
+
+            <section class="dashboard-section content-section" id="rooms">
+                <div class="section-title">
+                    <div>
+                        <h2>Room Management</h2>
+                        <p>Organize your hostel rooms.</p>
+                    </div>
+                </div>
+                <div class="empty-state">
+                    <div class="empty-icon">▦</div>
+                    <h3>No room records yet</h3>
+                    <p>Room information will appear here when it is added.</p>
+                </div>
+            </section>
+
+            <section class="dashboard-section content-section" id="payments">
+                <div class="section-title">
+                    <div>
+                        <h2>Payments</h2>
+                        <p>Manage student payment records.</p>
+                    </div>
+                </div>
+                <div class="empty-state">
+                    <div class="empty-icon">₹</div>
+                    <h3>No payment records yet</h3>
+                    <p>Payment records will appear here when they are added.</p>
+                </div>
+            </section>
+
+            <section class="dashboard-section content-section" id="bookings">
+                <div class="section-title">
+                    <div>
+                        <h2>Bookings</h2>
+                        <p>Manage hostel booking requests.</p>
+                    </div>
+                </div>
+                <div class="empty-state">
+                    <div class="empty-icon">▣</div>
+                    <h3>No booking records yet</h3>
+                    <p>Booking requests will appear here when submitted.</p>
+                </div>
+            </section>
+
+            <section class="dashboard-section content-section" id="complaints">
+                <div class="section-title">
+                    <div>
+                        <h2>Complaints</h2>
+                        <p>Review student complaints.</p>
+                    </div>
+                </div>
+                <div class="empty-state">
+                    <div class="empty-icon">✉</div>
+                    <h3>No complaints yet</h3>
+                    <p>Student complaints will appear here when submitted.</p>
+                </div>
+            </section>
+
+            <section class="dashboard-section content-section" id="announcements">
+                <div class="section-title">
+                    <div>
+                        <h2>Announcements</h2>
+                        <p>Manage hostel announcements.</p>
+                    </div>
+                </div>
+                <div class="empty-state">
+                    <div class="empty-icon">◉</div>
+                    <h3>No announcements yet</h3>
+                    <p>Announcements will appear here when created.</p>
+                </div>
+            </section>
+
+            <section class="dashboard-section content-section" id="settings">
+                <div class="section-title">
+                    <div>
+                        <h2>Settings</h2>
+                        <p>Manage your account preferences.</p>
+                    </div>
+                </div>
+                <div class="empty-state">
+                    <div class="empty-icon">⚙</div>
+                    <h3>Settings section</h3>
+                    <p>Account settings will be developed in a later step.</p>
+                </div>
+            </section>
+
+            <footer class="dashboard-footer">
+                © <span id="currentYear"></span> HostelBasai. All rights reserved.
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="../js/warden-dashboard.js"></script>
+
+</body>
+</html>

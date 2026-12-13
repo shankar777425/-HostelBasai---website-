@@ -1,0 +1,385 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="HostelBasai Super Admin Dashboard">
+
+    <title>Super Admin Dashboard | HostelBasai</title>
+
+    <link rel="stylesheet"
+          href="../css/super-admin-dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <img src="../assets/images/hostelbasai-logo.png" alt="HostelBasai" style="display:block;width:160px;max-width:100%;height:auto;">
+            <p>SUPER ADMIN PANEL</p>
+        </div>
+
+
+        <!-- ADMIN PROFILE -->
+        <div class="profile">
+
+            <div class="profile-avatar">A</div>
+
+            <div class="profile-info">
+                <h3>Super Admin</h3>
+                <p>Platform Administrator</p>
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+        <nav class="sidebar-nav">
+
+            <p class="nav-heading">MAIN MENU</p>
+
+            <a href="#overview" class="nav-link active">
+                <span>▦</span>
+                Overview
+            </a>
+
+            <a href="#hostel-requests" class="nav-link">
+                <span>▣</span>
+                Hostel Requests
+            </a>
+
+            <a href="#hostels" class="nav-link">
+                <span>⌂</span>
+                All Hostels
+            </a>
+
+            <a href="#wardens" class="nav-link">
+                <span>♙</span>
+                Warden Management
+            </a>
+
+            <a href="#users" class="nav-link">
+                <span>♧</span>
+                User Management
+            </a>
+
+
+            <p class="nav-heading secondary-heading">
+                SYSTEM
+            </p>
+
+            <a href="#settings" class="nav-link">
+                <span>⚙</span>
+                Platform Settings
+            </a>
+
+        </nav>
+
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-bottom">
+
+            <a href="login.html" class="logout-link">
+                <span>↪</span>
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <button
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+
+                    ☰
+
+                </button>
+
+                <div class="topbar-title">
+                    <h2>Super Admin Dashboard</h2>
+                    <p>Manage and monitor the HostelBasai platform.</p>
+                </div>
+
+            </div>
+
+
+            <div class="topbar-right">
+
+                <div class="admin-status"></div>
+
+                <span>Administrator Panel</span>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- OVERVIEW SECTION -->
+        <section class="dashboard-section" id="overview">
+
+            <div class="welcome-section">
+
+                <div>
+                    <p class="welcome-label">
+                        HostelBasai CONTROL CENTRE
+                    </p>
+
+                    <h1>Welcome, Super Admin!</h1>
+
+                    <p>
+                        Manage hostel registrations, wardens,
+                        users and platform settings from one place.
+                    </p>
+                </div>
+
+                <div class="welcome-icon">
+                    ⚙
+                </div>
+
+            </div>
+
+
+            <!-- OVERVIEW HEADING -->
+            <div class="section-heading">
+
+                <div>
+                    <h2>Platform Overview</h2>
+
+                    <p>
+                        Platform information will appear here
+                        when connected to the backend.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- EMPTY OVERVIEW -->
+            <div class="content-card empty-state">
+
+                <div class="empty-icon">▦</div>
+
+                <h3>No Platform Data Available</h3>
+
+                <p>
+                    Platform statistics and activity information
+                    will be displayed here once real data is available.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- HOSTEL REQUESTS -->
+        <section class="content-section" id="hostel-requests">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>Hostel Registration Requests</h2>
+
+                    <p>
+                        Review hostel registration applications.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="content-card empty-state">
+
+                <div class="empty-icon">▣</div>
+
+                <h3>No Registration Requests</h3>
+
+                <p>
+                    New hostel registration applications
+                    will appear here when submitted.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ALL HOSTELS -->
+        <section class="content-section" id="hostels">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>All Hostels</h2>
+
+                    <p>
+                        View and manage registered hostels.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="content-card empty-state">
+
+                <div class="empty-icon">⌂</div>
+
+                <h3>No Hostels Registered</h3>
+
+                <p>
+                    Approved hostel accounts will appear here.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- WARDEN MANAGEMENT -->
+        <section class="content-section" id="wardens">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>Warden Management</h2>
+
+                    <p>
+                        Manage warden accounts across the platform.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="content-card empty-state">
+
+                <div class="empty-icon">♙</div>
+
+                <h3>No Warden Accounts Available</h3>
+
+                <p>
+                    Warden account information will appear
+                    here when available.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- USER MANAGEMENT -->
+        <section class="content-section" id="users">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>User Management</h2>
+
+                    <p>
+                        Manage platform user accounts.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="content-card empty-state">
+
+                <div class="empty-icon">♧</div>
+
+                <h3>No User Records Available</h3>
+
+                <p>
+                    User information will appear here
+                    when real accounts are registered.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- PLATFORM SETTINGS -->
+        <section class="content-section" id="settings">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>Platform Settings</h2>
+
+                    <p>
+                        Manage the configuration of HostelBasai.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="content-card empty-state">
+
+                <div class="empty-icon">⚙</div>
+
+                <h3>Settings Are Not Configured</h3>
+
+                <p>
+                    Platform configuration options will be
+                    available when the settings functionality
+                    is implemented.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+
+            <p>
+                © <span id="currentYear"></span>
+                HostelBasai. All rights reserved.
+            </p>
+
+            <p>Super Admin Control Panel</p>
+
+        </footer>
+
+
+    </main>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script src="../js/super-admin-dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HostelBasai Student Dashboard">
+    <title>Student Dashboard | HostelBasai</title>
+
+    <link rel="stylesheet" href="../css/student-dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+            <img src="../assets/images/hostelbasai-logo.png" alt="HostelBasai" style="display:block;width:160px;max-width:100%;height:auto;">
+            <p>STUDENT PORTAL</p>
+        </div>
+
+        <div class="profile">
+            <div class="profile-avatar">S</div>
+            <div>
+                <h3>Student</h3>
+                <p>Student Account</p>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <p class="nav-heading">MENU</p>
+
+            <a href="#overview" class="nav-link active">
+                <span>▦</span> Overview
+            </a>
+
+            <a href="#my-room" class="nav-link">
+                <span>⌂</span> My Room
+            </a>
+
+            <a href="#payments" class="nav-link">
+                <span>₹</span> Payments
+            </a>
+
+            <a href="#complaints" class="nav-link">
+                <span>✉</span> Complaints
+            </a>
+
+            <a href="#announcements" class="nav-link">
+                <span>▤</span> Announcements
+            </a>
+
+            <a href="#profile" class="nav-link">
+                <span>◉</span> My Profile
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="login.html" class="logout-link">
+                <span>↪</span> Logout
+            </a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="topbar-title">
+                <h2>Student Dashboard</h2>
+                <p>Welcome to your student portal.</p>
+            </div>
+
+            <div class="topbar-right">
+                <div class="status-indicator"></div>
+                <span>Student Portal</span>
+            </div>
+
+        </header>
+
+
+        <!-- OVERVIEW -->
+        <section class="dashboard-section" id="overview">
+
+            <div class="welcome-section">
+                <div>
+                    <p class="welcome-label">STUDENT PORTAL</p>
+                    <h1>Welcome, Student!</h1>
+                    <p>Manage your hostel information from one place.</p>
+                </div>
+            </div>
+
+
+            <!-- QUICK ACCESS -->
+            <div class="section-heading">
+                <div>
+                    <h2>Quick Access</h2>
+                    <p>Choose a section to view your information.</p>
+                </div>
+            </div>
+
+            <div class="quick-access-grid">
+
+                <a href="#my-room" class="quick-card">
+                    <div class="card-icon">⌂</div>
+                    <h3>My Room</h3>
+                    <p>View your room information.</p>
+                    <span class="card-arrow">→</span>
+                </a>
+
+                <a href="#payments" class="quick-card">
+                    <div class="card-icon">₹</div>
+                    <h3>Payments</h3>
+                    <p>Check your payment records.</p>
+                    <span class="card-arrow">→</span>
+                </a>
+
+                <a href="#complaints" class="quick-card">
+                    <div class="card-icon">✉</div>
+                    <h3>Complaints</h3>
+                    <p>View and submit complaints.</p>
+                    <span class="card-arrow">→</span>
+                </a>
+
+                <a href="#announcements" class="quick-card">
+                    <div class="card-icon">▤</div>
+                    <h3>Announcements</h3>
+                    <p>Read hostel announcements.</p>
+                    <span class="card-arrow">→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- MY ROOM -->
+        <section class="content-section" id="my-room">
+
+            <div class="section-heading">
+                <div>
+                    <h2>My Room</h2>
+                    <p>Your assigned accommodation information.</p>
+                </div>
+            </div>
+
+            <div class="content-card empty-state">
+                <div class="empty-icon">⌂</div>
+                <h3>No Room Information Available</h3>
+                <p>Your room details will appear here once assigned by your warden.</p>
+            </div>
+
+        </section>
+
+
+        <!-- PAYMENTS -->
+        <section class="content-section" id="payments">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Payment Records</h2>
+                    <p>View your hostel payment information.</p>
+                </div>
+            </div>
+
+            <div class="content-card empty-state">
+                <div class="empty-icon">₹</div>
+                <h3>No Payment Records Available</h3>
+                <p>Your payment history will appear here when records are added.</p>
+            </div>
+
+        </section>
+
+
+        <!-- COMPLAINTS -->
+        <section class="content-section" id="complaints">
+
+            <div class="section-heading">
+                <div>
+                    <h2>My Complaints</h2>
+                    <p>Keep track of issues reported to your hostel.</p>
+                </div>
+            </div>
+
+            <div class="content-card empty-state">
+                <div class="empty-icon">✉</div>
+                <h3>No Complaints Available</h3>
+                <p>You have no complaint records to display.</p>
+            </div>
+
+        </section>
+
+
+        <!-- ANNOUNCEMENTS -->
+        <section class="content-section" id="announcements">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Announcements</h2>
+                    <p>Updates and notices from your hostel.</p>
+                </div>
+            </div>
+
+            <div class="content-card empty-state">
+                <div class="empty-icon">▤</div>
+                <h3>No Announcements Available</h3>
+                <p>New hostel announcements will appear here.</p>
+            </div>
+
+        </section>
+
+
+        <!-- PROFILE -->
+        <section class="content-section" id="profile">
+
+            <div class="section-heading">
+                <div>
+                    <h2>My Profile</h2>
+                    <p>Your personal account information.</p>
+                </div>
+            </div>
+
+            <div class="content-card empty-state">
+                <div class="empty-icon">◉</div>
+                <h3>Profile Information Not Available</h3>
+                <p>Your personal information will appear here after your account is connected.</p>
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+            <p>© <span id="currentYear"></span> HostelBasai. All rights reserved.</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="../js/student-dashboard.js"></script>
+
+</body>
+</html>

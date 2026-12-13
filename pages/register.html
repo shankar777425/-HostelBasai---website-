@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071426">
+
+    <title>Register | HostelBasai</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/register.css">
+</head>
+
+<body class="register-page">
+
+<header class="header">
+    <nav class="navbar container">
+
+        <a href="../index.html" class="logo"><img src="../assets/images/hostelbasai-logo.png" alt="HostelBasai" style="display:block;width:160px;max-width:100%;height:auto;"></a>
+
+        <a href="../index.html" class="back-home">
+            ← Back to Home
+        </a>
+
+    </nav>
+</header>
+
+
+<main class="register-main">
+
+    <section class="register-wrapper">
+
+        <div class="register-heading">
+
+            <div class="section-label">
+                <span></span>
+                JOIN HostelBasai
+            </div>
+
+            <h1>Create Your <span>Account.</span></h1>
+
+            <p>
+                Choose how you want to use HostelBasai
+                and complete your registration.
+            </p>
+
+        </div>
+
+
+        <!-- ACCOUNT TYPE SELECTOR -->
+
+        <div class="account-selector">
+
+            <button class="account-option active"
+                    type="button"
+                    data-type="warden">
+
+                <span class="account-icon">🏢</span>
+
+                <span>
+                    <strong>Warden</strong>
+                    <small>Register your hostel</small>
+                </span>
+
+            </button>
+
+
+            <button class="account-option"
+                    type="button"
+                    data-type="student">
+
+                <span class="account-icon">🎓</span>
+
+                <span>
+                    <strong>Student</strong>
+                    <small>Join your hostel</small>
+                </span>
+
+            </button>
+
+        </div>
+
+
+        <!-- WARDEN FORM -->
+
+        <form id="wardenForm" class="registration-form">
+
+            <div class="form-heading">
+                <h2>Warden Registration</h2>
+
+                <p>
+                    Create your account and submit your hostel
+                    for platform approval.
+                </p>
+            </div>
+
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="wardenName">Full Name *</label>
+
+                    <input
+                        type="text"
+                        id="wardenName"
+                        name="wardenName"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="wardenEmail">Email Address *</label>
+
+                    <input
+                        type="email"
+                        id="wardenEmail"
+                        name="wardenEmail"
+                        placeholder="example@email.com"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="wardenPhone">Phone Number *</label>
+
+                    <input
+                        type="tel"
+                        id="wardenPhone"
+                        name="wardenPhone"
+                        placeholder="Enter your phone number"
+                        autocomplete="tel"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="hostelName">Hostel Name *</label>
+
+                    <input
+                        type="text"
+                        id="hostelName"
+                        name="hostelName"
+                        placeholder="Enter hostel name"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group full-width">
+                    <label for="hostelAddress">Hostel Address *</label>
+
+                    <input
+                        type="text"
+                        id="hostelAddress"
+                        name="hostelAddress"
+                        placeholder="Enter complete hostel address"
+                        autocomplete="street-address"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="wardenPassword">Password *</label>
+
+                    <input
+                        type="password"
+                        id="wardenPassword"
+                        name="wardenPassword"
+                        placeholder="Create a password"
+                        autocomplete="new-password"
+                        minlength="8"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="wardenConfirmPassword">Confirm Password *</label>
+
+                    <input
+                        type="password"
+                        id="wardenConfirmPassword"
+                        name="wardenConfirmPassword"
+                        placeholder="Confirm your password"
+                        autocomplete="new-password"
+                        minlength="8"
+                        required
+                    >
+                </div>
+
+            </div>
+
+
+            <div class="approval-notice">
+                <span>ℹ️</span>
+
+                <p>
+                    Your hostel registration will be reviewed
+                    by the HostelBasai Super Admin. You can access
+                    hostel management features after approval.
+                </p>
+            </div>
+
+
+            <button type="submit" class="btn btn-primary submit-btn">
+                Submit Hostel Registration →
+            </button>
+
+            <p class="form-message" id="wardenMessage" aria-live="polite"></p>
+
+        </form>
+
+
+        <!-- STUDENT FORM -->
+
+        <form id="studentForm"
+              class="registration-form"
+              hidden>
+
+            <div class="form-heading">
+                <h2>Student Registration</h2>
+
+                <p>
+                    Join your hostel using the invitation code
+                    provided by your warden.
+                </p>
+            </div>
+
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="studentName">Full Name *</label>
+
+                    <input
+                        type="text"
+                        id="studentName"
+                        name="studentName"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="studentEmail">Email Address *</label>
+
+                    <input
+                        type="email"
+                        id="studentEmail"
+                        name="studentEmail"
+                        placeholder="example@email.com"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="studentPhone">Phone Number *</label>
+
+                    <input
+                        type="tel"
+                        id="studentPhone"
+                        name="studentPhone"
+                        placeholder="Enter your phone number"
+                        autocomplete="tel"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="invitationCode">Hostel Invitation Code *</label>
+
+                    <input
+                        type="text"
+                        id="invitationCode"
+                        name="invitationCode"
+                        placeholder="Enter invitation code"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group full-width">
+                    <label for="studentAddress">Address *</label>
+
+                    <input
+                        type="text"
+                        id="studentAddress"
+                        name="studentAddress"
+                        placeholder="Enter your address"
+                        autocomplete="street-address"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="studentPassword">Password *</label>
+
+                    <input
+                        type="password"
+                        id="studentPassword"
+                        name="studentPassword"
+                        placeholder="Create a password"
+                        autocomplete="new-password"
+                        minlength="8"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="studentConfirmPassword">Confirm Password *</label>
+
+                    <input
+                        type="password"
+                        id="studentConfirmPassword"
+                        name="studentConfirmPassword"
+                        placeholder="Confirm your password"
+                        autocomplete="new-password"
+                        minlength="8"
+                        required
+                    >
+                </div>
+
+            </div>
+
+
+            <div class="approval-notice">
+                <span>ℹ️</span>
+
+                <p>
+                    Your registration will be submitted to the
+                    selected hostel for verification. You can
+                    access your student account after approval.
+                </p>
+            </div>
+
+
+            <button type="submit" class="btn btn-primary submit-btn">
+                Submit Student Registration →
+            </button>
+
+            <p class="form-message" id="studentMessage" aria-live="polite"></p>
+
+        </form>
+
+
+        <div class="register-footer">
+            Already have an account?
+            <a href="login.html">Log in here</a>
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="register-bottom">
+    © <span id="currentYear"></span> HostelBasai. All rights reserved.
+</footer>
+
+
+<script src="../js/register.js"></script>
+
+</body>
+</html>

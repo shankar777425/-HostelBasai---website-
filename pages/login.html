@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071426">
+
+    <title>Login | HostelBasai</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+
+<body class="login-page">
+
+<header class="header">
+    <nav class="navbar container">
+
+        <a href="../index.html" class="logo"><img src="../assets/images/hostelbasai-logo.png" alt="HostelBasai" style="display:block;width:160px;max-width:100%;height:auto;"></a>
+
+        <a href="../index.html" class="login-back">
+            ← Back to Home
+        </a>
+
+    </nav>
+</header>
+
+
+<main class="login-main">
+
+    <section class="login-wrapper">
+
+        <div class="login-heading">
+
+            <div class="login-label">
+                <span></span>
+                WELCOME BACK
+            </div>
+
+            <h1>Sign in to <span>HostelBasai.</span></h1>
+
+            <p>
+                Access your hostel management account
+                securely and continue where you left off.
+            </p>
+
+        </div>
+
+
+        <!-- ACCOUNT TYPE -->
+
+        <div class="login-account-selector">
+
+            <button type="button"
+                    class="login-account active"
+                    data-role="warden">
+
+                <span>🏢</span>
+                <strong>Warden</strong>
+
+            </button>
+
+            <button type="button"
+                    class="login-account"
+                    data-role="student">
+
+                <span>🎓</span>
+                <strong>Student</strong>
+
+            </button>
+
+            <button type="button"
+                    class="login-account"
+                    data-role="admin">
+
+                <span>🛡️</span>
+                <strong>Admin</strong>
+
+            </button>
+
+        </div>
+
+
+        <!-- LOGIN FORM -->
+
+        <form id="loginForm">
+
+            <div class="login-form-heading">
+
+                <h2 id="loginTitle">Warden Login</h2>
+
+                <p id="loginDescription">
+                    Sign in to manage your hostel.
+                </p>
+
+            </div>
+
+
+            <div class="login-field">
+
+                <label for="loginEmail">Email Address</label>
+
+                <input
+                    type="email"
+                    id="loginEmail"
+                    name="email"
+                    placeholder="Enter your email address"
+                    autocomplete="username"
+                    required
+                >
+
+            </div>
+
+
+            <div class="login-field">
+
+                <label for="loginPassword">Password</label>
+
+                <div class="password-wrapper">
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        name="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        id="togglePassword"
+                        class="password-toggle"
+                        aria-label="Show password"
+                    >
+                        Show
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="login-options">
+
+                <label class="remember-option">
+
+                    <input type="checkbox" id="rememberMe">
+
+                    <span>Remember me</span>
+
+                </label>
+
+                <a href="#" id="forgotPassword">
+                    Forgot password?
+                </a>
+
+            </div>
+
+
+            <button type="submit" class="login-submit">
+
+                Sign In
+
+                <span>→</span>
+
+            </button>
+
+
+            <p id="loginMessage"
+               class="login-message"
+               aria-live="polite">
+            </p>
+
+        </form>
+
+
+        <div class="login-divider">
+            <span></span>
+            <p>NEW TO HostelBasai?</p>
+            <span></span>
+        </div>
+
+
+        <div class="login-register">
+
+            Don't have an account?
+
+            <a href="register.html">
+                Create Account
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="login-bottom">
+
+    © <span id="currentYear"></span>
+    HostelBasai. All rights reserved.
+
+</footer>
+
+
+<script src="../js/login.js"></script>
+
+</body>
+</html>
