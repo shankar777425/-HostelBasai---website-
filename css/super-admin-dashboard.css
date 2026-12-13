@@ -1,0 +1,603 @@
+
+/* =========================================
+   HOSTELHUB - SUPER ADMIN DASHBOARD
+   Professional Dark Blue Theme
+========================================= */
+
+
+/* 1. GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-main: #071426;
+    --bg-sidebar: #091a30;
+    --bg-card: #10243d;
+    --bg-card-hover: #142d4b;
+
+    --primary-blue: #2878f0;
+    --light-blue: #60a5fa;
+
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+
+    --border-color: rgba(148, 163, 184, 0.12);
+
+    --transition: all 0.3s ease;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bg-main);
+    color: var(--text-primary);
+    min-height: 100vh;
+}
+
+
+/* 2. DASHBOARD LAYOUT */
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* 3. SIDEBAR */
+
+.sidebar {
+    width: 260px;
+    min-width: 260px;
+
+    height: 100vh;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 28px 18px;
+
+    background: var(--bg-sidebar);
+    border-right: 1px solid var(--border-color);
+
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+
+/* LOGO */
+
+.logo {
+    padding: 0 12px 28px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.logo h2 {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo h2 span {
+    color: var(--light-blue);
+}
+
+.logo p {
+    margin-top: 5px;
+
+    color: var(--text-secondary);
+
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* ADMIN PROFILE */
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 22px 10px;
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.profile-avatar {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #2878f0, #1553b7);
+
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.profile-info h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.profile-info p {
+    font-size: 11px;
+    color: var(--text-secondary);
+}
+
+
+/* 4. SIDEBAR NAVIGATION */
+
+.sidebar-nav {
+    margin-top: 25px;
+}
+
+.nav-heading {
+    padding: 0 12px;
+    margin-bottom: 12px;
+
+    color: #64748b;
+
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.secondary-heading {
+    margin-top: 25px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 13px 14px;
+    margin-bottom: 6px;
+
+    border-radius: 9px;
+
+    color: var(--text-secondary);
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: var(--transition);
+}
+
+.nav-link span {
+    width: 20px;
+
+    font-size: 18px;
+    text-align: center;
+}
+
+.nav-link:hover {
+    background: rgba(40, 120, 240, 0.12);
+    color: var(--light-blue);
+}
+
+.nav-link.active {
+    background: rgba(40, 120, 240, 0.18);
+    color: var(--light-blue);
+
+    border-left: 3px solid var(--primary-blue);
+}
+
+
+/* 5. SIDEBAR BOTTOM */
+
+.sidebar-bottom {
+    margin-top: auto;
+    padding-top: 25px;
+
+    border-top: 1px solid var(--border-color);
+}
+
+.logout-link {
+    display: block;
+
+    padding: 12px;
+
+    color: #f87171;
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+
+    transition: var(--transition);
+}
+
+.logout-link:hover {
+    background: rgba(248, 113, 113, 0.1);
+}
+
+.logout-link span {
+    margin-right: 10px;
+}
+
+
+/* 6. MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+
+    margin-left: 260px;
+    padding: 0 35px;
+}
+
+
+/* 7. TOPBAR */
+
+.topbar {
+    min-height: 95px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.topbar-title h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.topbar-title p {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.admin-status {
+    width: 8px;
+    height: 8px;
+
+    background: #22c55e;
+    border-radius: 50%;
+}
+
+
+/* MOBILE MENU BUTTON */
+
+.menu-toggle {
+    display: none;
+
+    padding: 9px 12px;
+
+    background: var(--bg-card);
+    color: white;
+
+    border: 1px solid var(--border-color);
+    border-radius: 7px;
+
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+/* 8. DASHBOARD OVERVIEW */
+
+.dashboard-section {
+    padding: 32px 0;
+}
+
+
+/* WELCOME SECTION */
+
+.welcome-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 35px;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(40, 120, 240, 0.25),
+            transparent 45%
+        ),
+        linear-gradient(120deg, #102b4c, #0b1d35);
+
+    border: 1px solid rgba(96, 165, 250, 0.15);
+    border-radius: 15px;
+
+    margin-bottom: 38px;
+}
+
+.welcome-label {
+    color: var(--light-blue);
+
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+.welcome-section h1 {
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.welcome-section p:last-child {
+    color: var(--text-secondary);
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.welcome-icon {
+    width: 75px;
+    height: 75px;
+    min-width: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(40, 120, 240, 0.15);
+
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    border-radius: 18px;
+
+    color: var(--light-blue);
+    font-size: 35px;
+}
+
+
+/* 9. SECTION HEADINGS */
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: 19px;
+    margin-bottom: 7px;
+}
+
+.section-heading p {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* 10. CONTENT SECTIONS */
+
+.content-section {
+    padding: 30px 0;
+
+    border-top: 1px solid var(--border-color);
+}
+
+.content-card {
+    padding: 25px;
+
+    background: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+
+/* 11. EMPTY STATES */
+
+.empty-state {
+    min-height: 230px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.empty-icon {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(40, 120, 240, 0.13);
+    color: var(--light-blue);
+
+    border-radius: 14px;
+
+    font-size: 27px;
+
+    margin-bottom: 17px;
+}
+
+.empty-state h3 {
+    font-size: 15px;
+    margin-bottom: 9px;
+}
+
+.empty-state p {
+    max-width: 400px;
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* 12. FOOTER */
+
+.dashboard-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    padding: 25px 0;
+    margin-top: 20px;
+
+    border-top: 1px solid var(--border-color);
+}
+
+.dashboard-footer p {
+    color: var(--text-secondary);
+    font-size: 11px;
+}
+
+
+/* 13. TABLET RESPONSIVENESS */
+
+@media (max-width: 1000px) {
+
+    .main-content {
+        padding: 0 25px;
+    }
+
+    .welcome-section {
+        padding: 28px;
+    }
+
+}
+
+
+/* 14. MOBILE RESPONSIVENESS */
+
+@media (max-width: 760px) {
+
+    .sidebar {
+        left: -270px;
+
+        transition: left 0.3s ease;
+    }
+
+    .sidebar.open {
+        left: 0;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 0 18px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .topbar {
+        min-height: 80px;
+    }
+
+    .topbar-title h2 {
+        font-size: 16px;
+    }
+
+    .topbar-title p {
+        font-size: 10px;
+    }
+
+    .topbar-right {
+        display: none;
+    }
+
+    .welcome-section {
+        padding: 25px 20px;
+    }
+
+    .welcome-section h1 {
+        font-size: 23px;
+    }
+
+    .welcome-icon {
+        width: 55px;
+        height: 55px;
+        min-width: 55px;
+        font-size: 25px;
+    }
+
+    .dashboard-section {
+        padding: 25px 0;
+    }
+
+}
+
+
+/* 15. SMALL MOBILE SCREENS */
+
+@media (max-width: 480px) {
+
+    .main-content {
+        padding: 0 14px;
+    }
+
+    .welcome-section {
+        padding: 22px 17px;
+    }
+
+    .welcome-section h1 {
+        font-size: 21px;
+    }
+
+    .welcome-icon {
+        display: none;
+    }
+
+    .section-heading h2 {
+        font-size: 17px;
+    }
+
+    .empty-state {
+        padding: 20px 14px;
+    }
+
+    .dashboard-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}

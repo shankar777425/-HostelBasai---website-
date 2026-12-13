@@ -1,0 +1,343 @@
+
+/* =====================================
+   HOSTELHUB REGISTRATION PAGE
+===================================== */
+
+.register-page {
+    min-height: 100vh;
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(37, 99, 235, 0.13),
+            transparent 35%
+        ),
+        #071426;
+}
+
+.back-home {
+    color: #B8C7DA;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    color: #93C5FD;
+}
+
+.register-main {
+    padding: 70px 20px 90px;
+}
+
+.register-wrapper {
+    width: 100%;
+    max-width: 760px;
+    margin: auto;
+
+    padding: 40px;
+
+    border: 1px solid rgba(148, 163, 184, 0.17);
+    border-radius: 20px;
+
+    background: rgba(13, 31, 60, 0.88);
+
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.22);
+}
+
+.register-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.register-heading h1 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(30px, 5vw, 43px);
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.register-heading h1 span {
+    color: #60A5FA;
+}
+
+.register-heading p {
+    color: #B8C7DA;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+
+/* Account selector */
+
+.account-selector {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.account-option {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    text-align: left;
+
+    padding: 18px;
+
+    background: #102747;
+
+    border: 1px solid rgba(148, 163, 184, 0.15);
+    border-radius: 13px;
+
+    color: white;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.account-option:hover {
+    border-color: #3B82F6;
+}
+
+.account-option.active {
+    background: rgba(37, 99, 235, 0.16);
+    border-color: #3B82F6;
+
+    box-shadow: 0 0 20px rgba(37, 99, 235, 0.10);
+}
+
+.account-icon {
+    width: 48px;
+    height: 48px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 12px;
+
+    background: rgba(59, 130, 246, 0.17);
+
+    font-size: 23px;
+}
+
+.account-option strong {
+    display: block;
+    font-size: 15px;
+}
+
+.account-option small {
+    display: block;
+    color: #9DB0C9;
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+
+/* Form heading */
+
+.form-heading {
+    margin-bottom: 25px;
+}
+
+.form-heading h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 23px;
+    margin-bottom: 7px;
+}
+
+.form-heading p {
+    color: #9DB0C9;
+    font-size: 13px;
+}
+
+
+/* Form layout */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    color: #DCE8F7;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    height: 48px;
+
+    padding: 0 14px;
+
+    color: white;
+    background: #091A31;
+
+    border: 1px solid rgba(148, 163, 184, 0.20);
+    border-radius: 9px;
+
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input::placeholder {
+    color: #71839C;
+}
+
+.form-group input:focus {
+    border-color: #3B82F6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+
+/* Approval notice */
+
+.approval-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    margin: 25px 0;
+
+    padding: 15px;
+
+    border: 1px solid rgba(96, 165, 250, 0.18);
+    border-radius: 10px;
+
+    background: rgba(37, 99, 235, 0.09);
+}
+
+.approval-notice > span {
+    font-size: 18px;
+}
+
+.approval-notice p {
+    color: #B8C7DA;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* Submit button */
+
+.submit-btn {
+    width: 100%;
+    min-height: 50px;
+    border: none;
+}
+
+.form-message {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.form-message.error {
+    color: #FCA5A5;
+}
+
+.form-message.success {
+    color: #86EFAC;
+}
+
+
+/* Footer */
+
+.register-footer {
+    text-align: center;
+    margin-top: 30px;
+
+    color: #9DB0C9;
+    font-size: 13px;
+}
+
+.register-footer a {
+    color: #60A5FA;
+    font-weight: 700;
+}
+
+.register-footer a:hover {
+    text-decoration: underline;
+}
+
+.register-bottom {
+    text-align: center;
+    padding: 20px;
+
+    color: #8497B0;
+    font-size: 12px;
+}
+
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+
+    .register-main {
+        padding: 40px 14px 60px;
+    }
+
+    .register-wrapper {
+        padding: 25px 18px;
+    }
+
+    .account-selector {
+        gap: 9px;
+    }
+
+    .account-option {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 9px;
+        padding: 13px;
+    }
+
+    .account-option strong {
+        font-size: 13px;
+    }
+
+    .account-option small {
+        font-size: 10px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full-width {
+        grid-column: auto;
+    }
+
+    .register-heading h1 {
+        font-size: 31px;
+    }
+
+    .form-heading h2 {
+        font-size: 20px;
+    }
+
+    .navbar {
+        gap: 10px;
+    }
+
+    .back-home {
+        font-size: 12px;
+    }
+
+}
